@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\bin\Debug\net9.0\SelStatementsDemoCSharp-65.exe
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\bin\Debug\net9.0\SelStatementsDemoCSharp-65.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\bin\Debug\net9.0\SelStatementsDemoCSharp-65.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\bin\Debug\net9.0\SelStatementsDemoCSharp-65.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\bin\Debug\net9.0\SelStatementsDemoCSharp-65.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\refint\SelStatementsDemoCSharp-65.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\SelStatementsDemoCSharp-65.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SelStatementsDemoCSharp-65\SelStatementsDemoCSharp-65\obj\Debug\net9.0\ref\SelStatementsDemoCSharp-65.dll
